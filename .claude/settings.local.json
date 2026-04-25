@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python simulation.py --num-seekers 3 --time-limit 0.3 --iterations 200 --seed 42)",
+      "Bash(python simulation.py --num-seekers 5 --time-limit 0.5 --iterations 500 --games 5 --seed 0)",
+      "Bash(python -c ' *)",
+      "Bash(python -c \"import numpy\")",
+      "Bash(python simulation.py --num-seekers 5 --time-limit 1.0 --iterations 1000 --seed 123)",
+      "Bash(python simulation.py --num-seekers 5 --time-limit 1.0 --iterations 1000 --games 10 --seed 0)",
+      "Bash(python simulation.py --num-seekers 5 --time-limit 1.0 --iterations 1000 --games 10 --seed 5)",
+      "Bash(python experiments.py)",
+      "Bash(tasklist.exe)"
+    ]
+  }
+}
